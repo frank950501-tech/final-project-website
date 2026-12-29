@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="網頁程式設計期末作品集">
+  <title>期末實作｜網頁程式設計作品集</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="nav" aria-label="主要導覽">
+    <a class="brand" href="#top">WEB<span>LAB</span></a>
+    <button class="menu-toggle" type="button" aria-label="展開導覽" aria-expanded="false">☰</button>
+    <ul class="menu">
+      <li><a href="#about">關於課程</a></li>
+      <li class="dropdown">
+        <button type="button">作品集 ▾</button>
+        <ul class="submenu">
+          <li><a href="#chapters">課程章節</a></li>
+          <li><a href="#demo">互動展示</a></li>
+        </ul>
+      </li>
+      <li><a href="tech.html">技術說明</a></li>
+    </ul>
+  </nav>
+
+  <main id="top">
+    <header class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">FINAL PROJECT · 2026</p>
+        <h1>把學過的網頁技術，<br><em>變成可互動的作品</em></h1>
+        <p class="lead">從 HTML 架構、CSS 視覺到 JavaScript 陣列、函式與 DOM 操作，這個作品集整理了課堂學習成果與實作練習。</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#chapters">瀏覽課程作品</a>
+          <a class="button ghost" href="tech.html">查看技術應用</a>
+        </div>
+      </div>
+      <div class="hero-card" aria-label="課程進度">
+        <span class="orbit orbit-a"></span>
+        <span class="orbit orbit-b"></span>
+        <div class="progress-ring" id="progressRing">
+          <strong id="progressNumber">16</strong>
+          <span>章節主題</span>
+        </div>
+        <p>HTML · CSS · JavaScript</p>
+      </div>
+    </header>
+
+    <section class="ticker" aria-label="課程技術">
+      <span>HTML 語意結構</span><b>•</b>
+      <span>CSS 多層選單</span><b>•</b>
+      <span>Position 排版</span><b>•</b>
+      <span>陣列與函式</span><b>•</b>
+      <span>DOM 互動</span>
+    </section>
+
+    <section id="about" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">ABOUT THE PROJECT</p>
+        <h2>課堂到作品的每一步</h2>
+      </div>
+      <div class="about-grid">
+        <article class="about-card">
+          <span>01</span>
+          <h3>建立結構</h3>
+          <p>使用語意化標籤建立清楚、可維護的網頁骨架。</p>
+        </article>
+        <article class="about-card">
+          <span>02</span>
+          <h3>設計介面</h3>
+          <p>結合版面配置、色彩與 CSS 特效，塑造一致的視覺風格。</p>
+        </article>
+        <article class="about-card">
+          <span>03</span>
+          <h3>加入互動</h3>
+          <p>透過事件、陣列、函式與 DOM 操作完成動態體驗。</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="chapters" class="section chapters">
+      <div class="section-heading split">
+        <div>
+          <p class="eyebrow">COURSE MAP</p>
+          <h2>課程章節作品</h2>
+        </div>
+        <div class="filters" aria-label="章節篩選">
+          <button class="filter active" type="button" data-filter="all">全部</button>
+          <button class="filter" type="button" data-filter="html">HTML</button>
+          <button class="filter" type="button" data-filter="css">CSS</button>
+          <button class="filter" type="button" data-filter="js">JavaScript</button>
+        </div>
+      </div>
+      <div class="chapter-grid" id="chapterGrid"></div>
+    </section>
+
+    <section id="demo" class="section demo-section">
+      <div class="demo-copy">
+        <p class="eyebrow">LIVE DEMO</p>
+        <h2>隨機圖庫互動</h2>
+        <p>按下按鈕或點選圖片，示範陣列、亂數、事件監聽與 DOM 操作。</p>
+        <button id="changeImage" class="button primary" type="button">隨機換圖</button>
+      </div>
+      <figure class="image-demo" id="imageDemo">
+        <div class="art art-one" id="demoArt" role="img" aria-label="藍色幾何圖像">
+          <span></span><span></span><span></span>
+        </div>
+        <figcaption id="imageCaption">作品一／幾何藍調</figcaption>
+      </figure>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 網頁程式設計期末作品</p>
+    <a href="tech.html">技術與應用位置 ↗</a>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
